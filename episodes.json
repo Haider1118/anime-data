@@ -1,1 +1,187 @@
+{
+  "Medalist 2nd Season": {
+    "baseUrl": "https://server.sanime.net/Video/11879/{ep}.mp4",
+    "episodes": ["9_ST"]
+  },
 
+  "Diamond no Ace: Act II Second Season": {
+    "baseUrl": "https://server.sanime.net/Video/11904/{ep}.mp4",
+    "episodes": ["5_ST","6_ST","7_ST","8_ST","9_ST","10_ST"]
+  },
+
+  "Mao": {
+    "baseUrl": "https://server.sanime.net/Video/11903/{ep}.mp4",
+    "episodes": ["4_ST","5_ST","6_ST","7_ST","8_ST","9_ST"]
+  },
+  "Nippon Sangoku": {
+    "baseUrl": "https://server.sanime.net/Video/11905/{ep}.mp4",
+    "episodes": ["3_ST","4_ST","5_ST","6_ST","7_ST","8_ST","9_ST","10_ST"]
+  },
+  "Ghost Concert: Missing Songs": {
+    "baseUrl": "https://server.sanime.net/Video/11907/{ep}.mp4",
+    "episodes": ["3_ST","4_ST","5_ST","6_ST","7_ST","8_ST","9_ST","10_ST"]
+  },
+  "One Piece": {
+    "baseUrl": "https://server.sanime.net/Video/532/{ep}.mp4",
+    "episodes": ["1158_ST","1159_ST","1160_ST"]
+  },
+  "Digimon Beatbreak": {
+    "baseUrl": "https://server.sanime.net/Video/11812/{ep}.mp4",
+    "episodes": ["27_ST","28_ST","29_ST","30_ST","31_ST","32_ST","33_ST","34_ST"]
+  },
+  "Yozakura-san Chi no Daisakusen 2nd Season": {
+    "baseUrl": "https://server.sanime.net/Video/11924/{ep}.mp4",
+    "episodes": ["2_ST","3_ST","4_ST","5_ST","6_ST","7_ST","8_ST","9_ST"]
+  },
+
+  "Tongari Boushi no Atelier": {
+    "baseUrl": "https://server.sanime.net/Video/11908/{ep}.mp4",
+    "episodes": ["4_ST","5_ST","6_ST","7_ST","8_ST","9_ST","10_ST"]
+  },
+
+  "Ponkotsu Fuuki Iin to Skirt-take ga Futekisetsu na JK no Hanashi": {
+    "baseUrl": "https://server.sanime.net/Video/11909/{ep}.mp4",
+    "episodes": ["3_ST","4_ST","5_ST","6_ST","7_ST","8_ST","9_ST"]
+  },
+
+  "Liar Game": {
+    "baseUrl": "https://server.sanime.net/Video/11910/{ep}.mp4",
+    "episodes": ["3_ST","4_ST","5_ST","6_ST","7_ST","8_ST","9_ST"]
+  },
+  "Aishiteru Game wo Owarasetai": {
+    "baseUrl": "https://server.sanime.net/Video/11925/{ep}.mp4",
+    "episodes": ["2_ST","3_ST","4_ST","5_ST","6_ST","7_ST","8_ST","9_ST"]
+  },
+  "Kirio Fanclub": {
+    "baseUrl": "https://server.sanime.net/Video/11891/{ep}.mp4",
+    "episodes": ["3_ST","4_ST","5_ST","6_ST","7_ST"]
+  },
+  "Replica datte Koi wo Suru": {
+    "baseUrl": "https://server.sanime.net/Video/11915/{ep}.mp4",
+    "episodes": ["3_ST","4_ST","5_ST","6_ST","7_ST","8_ST","9_ST"]
+  },
+  "Class de 2-banme ni Kawaii Onnanoko to Tomodachi ni Natta": {
+    "baseUrl": "https://server.sanime.net/Video/11911/{ep}.mp4",
+    "episodes": ["3_ST","4_ST","5_ST","6_ST","7_ST","8_ST","9_ST"]
+  },
+  "Hidarikiki no Eren": {
+    "baseUrl": "https://server.sanime.net/Video/11912/{ep}.mp4",
+    "episodes": ["3_ST","4_ST","5_ST","6_ST","7_ST","8_ST"]
+  },
+  "Tadaima Ojamasaremasu!": {
+    "baseUrl": "https://server.sanime.net/Video/11913/{ep}.mp4",
+    "episodes": ["3_ST","4_ST","5_ST","6_ST","7_ST","8_ST","9_ST"]
+  },
+  "Youkoso Jitsuryoku Shijou Shugi no Kyoushitsu e 4th Season: 2-nensei-hen 1 Gakki": {
+    "baseUrl": "https://server.sanime.net/Video/11882/{ep}.mp4",
+    "episodes": ["7_ST","8_ST","9_ST","10_ST","11_ST","12_ST","13_ST"]
+  },
+  "Kanojo, Okarishimasu 5th Season": {
+    "baseUrl": "https://server.sanime.net/Video/11916/{ep}.mp4",
+    "episodes": ["3_ST","4_ST","5_ST","6_ST","7_ST","8_ST","9_ST"]
+  },
+  "Re:Zero kara Hajimeru Isekai Seikatsu 4th Season": {
+    "baseUrl": "https://server.sanime.net/Video/11917/{ep}.mp4",
+    "episodes": ["3_ST","4_ST","5_ST","6_ST","7_ST","8_ST"]
+  },
+  "Dorohedoro Season 2": {
+    "baseUrl": "https://server.sanime.net/Video/11883/{ep}.mp4",
+    "episodes": ["6_ST","7_ST","8_ST","9_ST","10_ST","11_ST"]
+  },
+  "Jidou Hanbaiki ni Umarekawatta Ore wa Meikyuu wo Samayou 3rd Season": {
+    "baseUrl": "https://server.sanime.net/Video/11884/{ep}.mp4",
+    "episodes": ["4_ST","5_ST","6_ST","7_ST","8_ST","9_ST","10_ST"]
+  },
+  "Nigashita Sakana wa Ookikatta ga Tsuriageta Sakana ga Ookisugita Ken": {
+    "baseUrl": "https://server.sanime.net/Video/11886/{ep}.mp4",
+    "episodes": ["4_ST","5_ST","6_ST","7_ST","8_ST","9_ST","10_ST"]
+  },
+  "The Beginning After the End Season 2 (Saikyou no Ousama Nidome no Jinsei wa Nani wo Suru Season 2)": {
+    "baseUrl": "https://server.sanime.net/Video/11885/{ep}.mp4",
+    "episodes": ["4_ST","5_ST","6_ST","7_ST","8_ST","9_ST","10_ST"]
+  },
+  "Himekishi wa Barbaroi no Yome": {
+    "baseUrl": "https://server.sanime.net/Video/11918/{ep}.mp4",
+    "episodes": ["3_ST","4_ST","5_ST","6_ST","7_ST","8_ST","9_ST"]
+  },
+   "Dr. Stone: Science Future Part 3": {
+    "baseUrl": "https://server.sanime.net/Video/11887/{ep}.mp4",
+    "episodes": ["4_ST","5_ST","6_ST","7_ST","8_ST","9_ST","10_ST"]
+  },
+   "Kujima Utaeba Ie Hororo": {
+    "baseUrl": "https://server.sanime.net/Video/11919/{ep}.mp4",
+    "episodes": ["3_ST","4_ST","5_ST","6_ST","7_ST","8_ST","9_ST"]
+  },
+   "Koori no Jouheki": {
+    "baseUrl": "https://server.sanime.net/Video/11888/{ep}.mp4",
+    "episodes": ["4_ST","5_ST","6_ST","7_ST","8_ST","9_ST"]
+  },
+   "Awajima Hyakkei": {
+    "baseUrl": "https://server.sanime.net/Video/11920/{ep}.mp4",
+    "episodes": ["3_ST","4_ST","5_ST","6_ST","7_ST","8_ST"]
+  },
+   "Haibara-kun no Tsuyokute Seishun New Game": {
+    "baseUrl": "https://server.sanime.net/Video/11889/{ep}.mp4",
+    "episodes": ["4_ST","5_ST","6_ST","7_ST","8_ST","9_ST"]
+  },
+   "Mata Korosarete Shimatta no desu ne Tantei-sama": {
+    "baseUrl": "https://server.sanime.net/Video/11890/{ep}.mp4",
+    "episodes": ["4_ST","5_ST","6_ST","7_ST","8_ST","9_ST"]
+  },
+  "Reincarnation no Kaben": {
+    "baseUrl": "https://server.sanime.net/Video/11892/{ep}.mp4",
+    "episodes": ["4_ST","5_ST","6_ST","7_ST","8_ST"]
+  },
+  "Jishou Akuyaku Reijou na Konyakusha no Kansatsu Kiroku": {
+    "baseUrl": "https://server.sanime.net/Video/11893/{ep}.mp4",
+    "episodes": ["4_ST","5_ST","6_ST","7_ST","8_ST","9_ST","10_ST"]
+  },
+  "Otonari no Tenshi-sama ni Itsunomanika Dame Ningen ni Sareteita Ken 2": {
+    "baseUrl": "https://server.sanime.net/Video/11894/{ep}.mp4",
+    "episodes": ["4_ST","5_ST","6_ST","7_ST","8_ST","9_ST","10_ST"]
+  },
+  "Tensei shitara Slime Datta Ken 4th Season": {
+    "baseUrl": "https://server.sanime.net/Video/11895/{ep}.mp4",
+    "episodes": ["4_ST","5_ST","6_ST","7_ST","8_ST","9_ST"]
+  },
+  "Hokuto no Ken: Fist of the North Star": {
+    "baseUrl": "https://server.sanime.net/Video/11922/{ep}.mp4",
+    "episodes": ["5_ST","6_ST","7_ST","8_ST","9_ST","10_ST","11_ST"]
+  },
+  "Honzuki no Gekokujou: Shisho ni Naru Tame ni wa Shudan wo Erandeiraremasen Ryoushu no Youjo": {
+    "baseUrl": "https://server.sanime.net/Video/11897/{ep}.mp4",
+    "episodes": ["4_ST","5_ST","6_ST","7_ST","8_ST","9_ST"]
+  },
+  "Mairimashita! Iruma-kun 4th Season": {
+    "baseUrl": "https://server.sanime.net/Video/11898/{ep}.mp4",
+    "episodes": ["4_ST","5_ST","6_ST","7_ST","8_ST","9_ST","10_ST"]
+  },
+  "Kill Ao": {
+    "baseUrl": "https://server.sanime.net/Video/11923/{ep}.mp4",
+    "episodes": ["3_ST","4_ST","5_ST","6_ST","7_ST","8_ST","9_ST"]
+  },
+  "Yomi no Tsugai": {
+    "baseUrl": "https://server.sanime.net/Video/11899/{ep}.mp4",
+    "episodes": ["4_ST","5_ST","6_ST","7_ST","8_ST","9_ST","10_ST"]
+  },
+  "Kanan-sama wa Akumade Choroi": {
+    "baseUrl": "https://server.sanime.net/Video/11900/{ep}.mp4",
+    "episodes": ["4_ST","5_ST","6_ST","7_ST","8_ST","9_ST"]
+  },
+  "Needy Girl Overdose": {
+    "baseUrl": "https://server.sanime.net/Video/11901/{ep}.mp4",
+    "episodes": ["4_ST","5_ST","6_ST","7_ST","8_ST","9_ST","10_ST"]
+  },
+  "Akane-banashi": {
+    "baseUrl": "https://server.sanime.net/Video/11902/{ep}.mp4",
+    "episodes": ["4_ST","5_ST","6_ST","7_ST","8_ST","9_ST","10_ST"]
+  },
+  "Tsue to Tsurugi no Wistoria Season 2": {
+    "baseUrl": "https://server.sanime.net/Video/11906/{ep}.mp4",
+    "episodes": ["3_ST","4_ST","5_ST","6_ST","7_ST","8_ST","9_ST"]
+  },
+  "Niwatori Fighter": {
+    "baseUrl": "https://server.sanime.net/Video/11921/{ep}.mp4",
+    "episodes": ["7_ST","8_ST","9_ST","10_ST","11_ST"]
+  }
+}
